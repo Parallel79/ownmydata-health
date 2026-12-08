@@ -28,5 +28,5 @@ vault:
 From what the owner said on 2026-11-18: diagnosed around 2019; takes ramipril for it.
 
 ## Links
-- Patient: [Pat Sample](../patient/pt-self.md)
+- Patient: [Jane Doe](../patient/pt-self.md)
 - Medication: [Ramipril 5 mg](../medications/med-20261118-ramipril.md)

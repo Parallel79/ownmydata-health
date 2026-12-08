@@ -27,4 +27,4 @@ vault:
 On 2026-11-18 the owner said: "I run 3 times a week".
 
 ## Links
-- Patient: [Pat Sample](../../../patient/pt-self.md)
+- Patient: [Jane Doe](../../../patient/pt-self.md)

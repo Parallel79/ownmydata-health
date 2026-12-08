@@ -30,4 +30,4 @@ vault:
 From what the owner said on 2026-11-18: takes ibuprofen now and then for headaches.
 
 ## Links
-- Patient: [Pat Sample](../patient/pt-self.md)
+- Patient: [Jane Doe](../patient/pt-self.md)

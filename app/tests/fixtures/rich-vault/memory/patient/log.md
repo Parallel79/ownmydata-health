@@ -6,5 +6,5 @@ Verbs: Created, Updated, Corrected, Verified, Linked, Closed, Reopened. History 
 
 ## 2026-11-18
 
-- **Updated** [Pat Sample](./pt-self.md): birth month and sex added (owner, /ownmydata:intake)
-- **Created** [Pat Sample](./pt-self.md): vault owner (/ownmydata:setup-health-vault)
+- **Updated** [Jane Doe](./pt-self.md): birth month and sex added (owner, /ownmydata:intake)
+- **Created** [Jane Doe](./pt-self.md): vault owner (/ownmydata:setup-health-vault)

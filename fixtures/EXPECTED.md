@@ -1,8 +1,8 @@
 # Fixtures and expected results
 
-All fixtures are **fictional**. Patient "Pat Sample", Example ENT Clinic, Example Medical Laboratory, Dr. A. Example and Dr. B. Familydoc do not exist. Every document carries a "FICTIONAL TEST DOCUMENT" footer.
+All fixtures are **fictional**. Patient "Jane Doe", Example ENT Clinic, Example Medical Laboratory, Dr. A. Example and Dr. B. Familydoc do not exist. Every document carries a "FICTIONAL TEST DOCUMENT" footer.
 
-Run in this order in a fresh `.test-vault/` (setup name: "Pat Sample"). "Today" in A6 is whatever date the test runs.
+Run in this order in a fresh `.test-vault/` (setup name: "Jane Doe"). "Today" in A6 is whatever date the test runs.
 
 | File / input | Used by |
 |---|---|

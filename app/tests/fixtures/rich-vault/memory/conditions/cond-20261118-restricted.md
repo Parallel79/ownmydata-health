@@ -30,4 +30,4 @@ vault:
 From what the owner said on 2026-11-18: anxiety; saw a therapist in 2021. More in the past now.
 
 ## Links
-- Patient: [Pat Sample](../patient/pt-self.md)
+- Patient: [Jane Doe](../patient/pt-self.md)

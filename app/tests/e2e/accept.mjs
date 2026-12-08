@@ -64,7 +64,7 @@ await clickText(page, 'button', 'Choose your vault folder')
 await page.waitForTimeout(500)
 await shot(page, '03-overview')
 const ov = await text(page)
-check('VA1', ov.includes('Pat Sample') && ov.includes('Health records'), 'overview with owner name')
+check('VA1', ov.includes('Jane Doe') && ov.includes('Health records'), 'overview with owner name')
 
 // Overview search across all sections; private records only match neutral words
 const search = page.getByPlaceholder('Search all your health records…')

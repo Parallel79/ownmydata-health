@@ -27,4 +27,4 @@ vault:
 On 2026-11-18 the owner said: "my mum has type 2 diabetes", diagnosed "around 55".
 
 ## Links
-- Patient: [Pat Sample](../patient/pt-self.md)
+- Patient: [Jane Doe](../patient/pt-self.md)

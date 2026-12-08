@@ -33,7 +33,7 @@ fhir:
       - {reference: "Organization/org-example-ent-clinic"}
 vault:
   source:
-    sha256: "c45cc5d1f1acbbcabb824924f316c7348a70d52ec775b411d8c2f406d26feac8"
+    sha256: "424538ee262f966fef92ec32b0d1890beb6c7115e327748bd2f7c6ca85a1d39f"
     original_filename: "01-ent-consult-note-2026-10-12.pdf"
   narrative: generated
 ---

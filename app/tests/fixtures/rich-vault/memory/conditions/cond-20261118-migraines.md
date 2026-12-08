@@ -30,5 +30,5 @@ vault:
 From what the owner said on 2026-11-18: migraines since they were a teenager; still gets them a few times a month. Takes ibuprofen now and then for headaches.
 
 ## Links
-- Patient: [Pat Sample](../patient/pt-self.md)
+- Patient: [Jane Doe](../patient/pt-self.md)
 - Medication: [Ibuprofen, as needed](../medications/med-20261118-ibuprofen.md)

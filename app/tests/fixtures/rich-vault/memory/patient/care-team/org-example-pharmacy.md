@@ -24,4 +24,4 @@ vault:
 The owner's pharmacy, on Main Street (owner, 2026-11-18).
 
 ## Links
-- Patient: [Pat Sample](../pt-self.md)
+- Patient: [Jane Doe](../pt-self.md)

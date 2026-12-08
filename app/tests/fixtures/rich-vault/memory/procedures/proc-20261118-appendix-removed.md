@@ -26,4 +26,4 @@ vault:
 From what the owner said on 2026-11-18: appendix taken out when they were 12; it went fine. This is the owner's account; there is no hospital record of it in the vault.
 
 ## Links
-- Patient: [Pat Sample](../patient/pt-self.md)
+- Patient: [Jane Doe](../patient/pt-self.md)

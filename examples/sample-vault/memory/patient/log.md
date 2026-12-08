@@ -6,4 +6,4 @@ Verbs: Created, Updated, Corrected, Verified, Linked, Closed, Reopened. History 
 
 ## 2026-11-18
 
-- **Created** [Pat Sample](./pt-self.md): vault owner (/ownmydata:setup-health-vault)
+- **Created** [Jane Doe](./pt-self.md): vault owner (/ownmydata:setup-health-vault)

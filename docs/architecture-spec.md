@@ -724,8 +724,8 @@ fhir:
   active: true
   name:
     - use: official
-      family: Sample
-      given: [Pat]
+      family: Doe
+      given: [Jane]
   gender: unknown
   birthDate: "1980-01"
   generalPractitioner:

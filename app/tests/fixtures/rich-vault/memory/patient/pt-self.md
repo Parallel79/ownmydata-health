@@ -1,6 +1,6 @@
 ---
 type: patient
-title: "Pat Sample"
+title: "Jane Doe"
 description: "The vault owner. One patient per vault."
 tags: [patient]
 aliases: [me, self]
@@ -11,7 +11,7 @@ fhir:
   resourceType: Patient
   id: pt-self
   name:
-    - text: "Pat Sample"
+    - text: "Jane Doe"
   gender: female
   birthDate: "1980-05"
 vault:
@@ -19,6 +19,6 @@ vault:
   narrative: generated
 ---
 
-# Pat Sample
+# Jane Doe
 
 The vault owner. Everything in this vault is about this person.

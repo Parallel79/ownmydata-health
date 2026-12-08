@@ -24,4 +24,4 @@ vault:
 From what the owner said on 2026-11-18: has worn glasses since age 10.
 
 ## Links
-- Patient: [Pat Sample](../pt-self.md)
+- Patient: [Jane Doe](../pt-self.md)

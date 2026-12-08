@@ -29,5 +29,5 @@ vault:
 From what the owner said on 2026-11-18: they carry an EpiPen because of their shellfish allergy.
 
 ## Links
-- Patient: [Pat Sample](../patient/pt-self.md)
+- Patient: [Jane Doe](../patient/pt-self.md)
 - Allergy: [Shellfish allergy](../allergies/alg-shellfish.md)

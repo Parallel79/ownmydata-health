@@ -29,7 +29,7 @@ fhir:
       - {reference: "Practitioner/prac-familydoc-family"}
 vault:
   source:
-    sha256: "3852ae7ecf3341e4c11594b7fc061f77a1b2292da91b5da5af60d8f9faea5b66"
+    sha256: "eb50a3e7af65abff85da2cd7a933da8add5e6add00b618019ea45247dc5369a2"
     original_filename: "02-lab-report-2026-10-14.pdf"
   narrative: generated
 ---

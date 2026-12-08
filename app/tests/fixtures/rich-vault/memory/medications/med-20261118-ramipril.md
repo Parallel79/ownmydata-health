@@ -31,5 +31,5 @@ vault:
 From what the owner said on 2026-11-18: ramipril 5 mg, once a day, for blood pressure.
 
 ## Links
-- Patient: [Pat Sample](../patient/pt-self.md)
+- Patient: [Jane Doe](../patient/pt-self.md)
 - Problem: [High blood pressure](../conditions/cond-20261118-high-blood-pressure.md)

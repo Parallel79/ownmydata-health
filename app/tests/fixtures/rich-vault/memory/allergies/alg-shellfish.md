@@ -34,4 +34,4 @@ vault:
 From what the owner said on 2026-11-18: shellfish makes their throat swell. They went to the emergency room for it once, in 2018, and now carry an EpiPen.
 
 ## Links
-- Patient: [Pat Sample](../patient/pt-self.md)
+- Patient: [Jane Doe](../patient/pt-self.md)

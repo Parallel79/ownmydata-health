@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.4
+
+Fix for the Claude plugin directory's policy check. Install commands are unchanged.
+
+- The vault template's instructions file now ships as `schema/_CLAUDE.md.txt`, so the plugin itself no longer contains a `CLAUDE.md`. Setup installs it in the new vault as `CLAUDE.md`, as before. Existing vaults need no changes.
+
 ## 0.2.3
 
 - The plugin manifest now links to the privacy policy (`privacyPolicyUrl`), and both READMEs link to it from their Privacy sections. Nothing else changed.

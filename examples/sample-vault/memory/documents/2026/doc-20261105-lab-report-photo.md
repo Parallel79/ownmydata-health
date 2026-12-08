@@ -28,7 +28,7 @@ fhir:
       - {reference: "Practitioner/prac-familydoc-family"}
 vault:
   source:
-    sha256: "ec788342196e43403ae4bd45810f56a1b07a9ad6c1fe748ff75b45cbf7e643b0"
+    sha256: "923845d19167d6d982698c37937c5afcb40a465b14bc2b446da84d284fbdef05"
     original_filename: "03-lab-report-photo-smudged-2026-11-05.png"
   narrative: generated
 ---
